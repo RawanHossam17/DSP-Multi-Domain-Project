@@ -1,0 +1,6 @@
+streamlit>=1.37
+plotly>=5.20
+numpy>=1.26
+scipy>=1.11
+opencv-python-headless>=4.8
+Pillow>=10
